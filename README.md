@@ -1,7 +1,5 @@
 # Orbit for OpenCode
 
-<!-- Maintainers: this package is not on npm yet. Publish it (see RELEASING.md) before announcing the install line below. -->
-
 Turn any task into the right API calls. Describe your task, and [Postman Orbit](https://www.buildwithorbit.ai)
 finds public API endpoints that fit, then generates instructions to call them, from auth to gotchas, so agents
 can discover, evaluate, and integrate public APIs.
@@ -13,16 +11,21 @@ This plugin wires Orbit into [OpenCode](https://opencode.ai):
 
 ## Install
 
-Add the plugin to your `opencode.json` (project) or `~/.config/opencode/opencode.json` (global):
+Install it straight from GitHub:
 
-```json
-{
-  "$schema": "https://opencode.ai/config.json",
-  "plugin": ["@postman/opencode-orbit"]
-}
+```bash
+opencode plugin github:Postman-Devrel/orbit-opencode-plugin
 ```
 
-OpenCode installs it on the next start. No API key and no account: Orbit's MCP server is authless.
+On OpenCode V2, the CLI takes `add`:
+
+```bash
+opencode plugin add github:Postman-Devrel/orbit-opencode-plugin
+```
+
+This adds the plugin to your `opencode.json`. Add `-g` (V1) to install it globally instead of per project. OpenCode loads it on the next start. No API key and no account: Orbit's MCP server is authless.
+
+Install from the default branch or a commit SHA. A branch name containing `/` breaks the install cache on OpenCode V1.
 
 Then, in OpenCode:
 
@@ -79,7 +82,7 @@ The same workflow ships as an [Agent Skill](https://opencode.ai/docs/skills/), w
 (no slash command needed). OpenCode can't install a skill from a plugin, so copy it once:
 
 ```bash
-# from a clone of this repo, or from node_modules/@postman/opencode-orbit
+# from a clone of this repo
 mkdir -p .opencode/skills
 cp -R skills/discover .opencode/skills/discover
 # or, for every project: ~/.config/opencode/skills/discover
