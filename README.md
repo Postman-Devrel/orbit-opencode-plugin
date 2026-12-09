@@ -1,7 +1,5 @@
 # Orbit for OpenCode
 
-<!-- Maintainers: this package is not on npm yet. Publish it (see RELEASING.md) before announcing the install line below. -->
-
 Turn any task into the right API calls. Describe your task, and [Postman Orbit](https://www.buildwithorbit.ai)
 finds public API endpoints that fit, then generates instructions to call them, from auth to gotchas, so agents
 can discover, evaluate, and integrate public APIs.
@@ -84,7 +82,7 @@ The same workflow ships as an [Agent Skill](https://opencode.ai/docs/skills/), w
 (no slash command needed). OpenCode can't install a skill from a plugin, so copy it once:
 
 ```bash
-# from a clone of this repo, or from node_modules/@postman/opencode-orbit
+# from a clone of this repo
 mkdir -p .opencode/skills
 cp -R skills/discover .opencode/skills/discover
 # or, for every project: ~/.config/opencode/skills/discover
