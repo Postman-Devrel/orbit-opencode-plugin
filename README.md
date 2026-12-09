@@ -13,16 +13,23 @@ This plugin wires Orbit into [OpenCode](https://opencode.ai):
 
 ## Install
 
-Add the plugin to your `opencode.json` (project) or `~/.config/opencode/opencode.json` (global):
+Install it straight from GitHub (no npm needed):
 
-```json
-{
-  "$schema": "https://opencode.ai/config.json",
-  "plugin": ["@postman/opencode-orbit"]
-}
+```bash
+opencode plugin github:Postman-Devrel/orbit-opencode-plugin
 ```
 
-OpenCode installs it on the next start. No API key and no account: Orbit's MCP server is authless.
+On OpenCode V2, the CLI takes `add`:
+
+```bash
+opencode plugin add github:Postman-Devrel/orbit-opencode-plugin
+```
+
+This adds the plugin to your `opencode.json`. Add `-g` (V1) to install it globally instead of per project. OpenCode loads it on the next start. No API key and no account: Orbit's MCP server is authless.
+
+Install from the default branch or a commit SHA. A branch name containing `/` breaks the install cache on OpenCode V1.
+
+Once `@postman/opencode-orbit` is published to npm, `"plugin": ["@postman/opencode-orbit"]` in your config will also work. It is not published yet.
 
 Then, in OpenCode:
 
