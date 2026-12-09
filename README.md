@@ -29,8 +29,6 @@ This adds the plugin to your `opencode.json`. Add `-g` (V1) to install it global
 
 Install from the default branch or a commit SHA. A branch name containing `/` breaks the install cache on OpenCode V1.
 
-Once `@postman/opencode-orbit` is published to npm, `"plugin": ["@postman/opencode-orbit"]` in your config will also work. It is not published yet.
-
 Then, in OpenCode:
 
 ```
