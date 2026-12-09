@@ -13,7 +13,7 @@ This plugin wires Orbit into [OpenCode](https://opencode.ai):
 
 ## Install
 
-Install it straight from GitHub (no npm needed):
+Install it straight from GitHub:
 
 ```bash
 opencode plugin github:Postman-Devrel/orbit-opencode-plugin
