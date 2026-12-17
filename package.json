@@ -1,7 +1,7 @@
 {
   "name": "@postman/opencode-orbit",
   "version": "1.0.0",
-  "description": "Postman Orbit for OpenCode: turn any task into the right API calls. Registers Orbit's MCP server and an /orbit-discover command.",
+  "description": "Orbit for OpenCode: turn any task into the right API calls. Registers Orbit's MCP server and an /orbit-discover command.",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

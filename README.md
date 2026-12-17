@@ -1,6 +1,6 @@
 # Orbit for OpenCode
 
-Turn any task into the right API calls. Describe your task, and [Postman Orbit](https://www.buildwithorbit.ai)
+Turn any task into the right API calls. Describe your task, and [Orbit](https://www.buildwithorbit.ai)
 finds public API endpoints that fit, then generates instructions to call them, from auth to gotchas, so agents
 can discover, evaluate, and integrate public APIs.
 
